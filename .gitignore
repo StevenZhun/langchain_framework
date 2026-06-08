@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+.DS_Store
+.idea/
+.vscode/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+Git/
+code/*.md
+code/01_LangChain_Fundation_files/
+README.md
